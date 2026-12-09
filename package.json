@@ -13,7 +13,7 @@
     "@typescript-eslint/parser": "^2.7.0",
     "chai": "~3.5.0",
     "chai-as-promised": "~6.0.0",
-    "cross-spawn": "6.0.5",
+    "cross-spawn": "6.0.8",
     "eslint": "~6.6.0",
     "protractor": "^5.4.1",
     "protractor-cucumber-framework": "^6.0.0",
